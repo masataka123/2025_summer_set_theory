@@ -149,7 +149,7 @@
 - 第8回 (2025/06/17). [基礎問題7の解答](https://masataka123.github.io/2025_summer_set_theory/material/7_基礎問題解答.pdf) [基礎問題8の解答](https://masataka123.github.io/2025_summer_set_theory/material/8_基礎問題解答.pdf)
 - (2025/06/24). 
 - 第9回 (2025/07/01).  [基礎問題9の解答](https://masataka123.github.io/2025_summer_set_theory/material/9_基礎問題解答.pdf)
-- 第10回 (2025/07/08). 
+- 第10回 (2025/07/08).  [基礎問題10の解答](https://masataka123.github.io/2025_summer_set_theory/material/10_基礎問題解答.pdf)
 - 第11回 (2025/07/15). 
 - 第12回 (2025/07/22). 
 - 第13回 (2025/07/29). 
