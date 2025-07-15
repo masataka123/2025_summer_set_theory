@@ -150,9 +150,9 @@
 - (2025/06/24). 
 - 第9回 (2025/07/01).  [基礎問題9の解答](https://masataka123.github.io/2025_summer_set_theory/material/9_基礎問題解答.pdf)
 - 第10回 (2025/07/08).  [基礎問題10の解答](https://masataka123.github.io/2025_summer_set_theory/material/10_基礎問題解答.pdf)
-- 第11回 (2025/07/15). 
-- 第12回 (2025/07/22). 
-- 第13回 (2025/07/29). 
+- 第11回 (2025/07/15).  [基礎問題11の解答](https://masataka123.github.io/2025_summer_set_theory/material/11_基礎問題解答.pdf)
+- 第12回 (2025/07/22). 配布したプリントはありません
+- 第13回 (2025/07/29). 試験の解説(予定)
 
 <!--
 
